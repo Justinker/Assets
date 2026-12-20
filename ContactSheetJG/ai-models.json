@@ -1,0 +1,74 @@
+{
+ "about": "AI Tagger versions for Contact Sheet JG. The program reads this list (contactsheet/packs.py); the files are attached to the GitHub Release named in each entry.",
+ "packs": [
+  {
+   "version": "v1",
+   "title": "AI Tagger 1 (December 2026)",
+   "about": "Suggests subjects (people, animals, landscapes, vehicles and more) and finds similar-looking photos. Runs on this computer only.",
+   "model": "siglip-base-224",
+   "detector": "rtdetr-v2-r50",
+   "python": "3.12",
+   "date": "2026-12-19",
+   "bytes": 1061065666,
+   "sha256": "35d52096b12353d5b0a9f0394f9afa4c7051992d58a393f4a4fd5d2a8298d6b2",
+   "parts": [
+    {
+     "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-AI-v1/ContactSheetJG-AI-v1.zip.001",
+     "bytes": 99614720,
+     "sha256": "9721efa9c5106bca497d40f4ea6ddc1ff2c6c1d467fe67ee45c0bcc72607725f"
+    },
+    {
+     "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-AI-v1/ContactSheetJG-AI-v1.zip.002",
+     "bytes": 99614720,
+     "sha256": "759c3c3723f27224787c1f35b5c318063a5afcceee0da9716f66041ab238cb14"
+    },
+    {
+     "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-AI-v1/ContactSheetJG-AI-v1.zip.003",
+     "bytes": 99614720,
+     "sha256": "10cca24bb8376442317ae224ab84b9d6af77a49ba4e6f87c783ba39c35ce882e"
+    },
+    {
+     "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-AI-v1/ContactSheetJG-AI-v1.zip.004",
+     "bytes": 99614720,
+     "sha256": "0585c8fcb3081665580e323b27dc11a64dbfa4c66734cca41a4ca5dbc990bbf3"
+    },
+    {
+     "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-AI-v1/ContactSheetJG-AI-v1.zip.005",
+     "bytes": 99614720,
+     "sha256": "40974a5a0fe403e7e55e654e14276cf81d52d7bb7d2db81765ae86c6a17ed5df"
+    },
+    {
+     "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-AI-v1/ContactSheetJG-AI-v1.zip.006",
+     "bytes": 99614720,
+     "sha256": "f651f49e2bf9020d5a645f2840ed34cc298de14be2b49288af4e53d8bf056ec0"
+    },
+    {
+     "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-AI-v1/ContactSheetJG-AI-v1.zip.007",
+     "bytes": 99614720,
+     "sha256": "15638586dc7a174008287e373e4e490a68a3d39919fb97b3d733a898cbbed2e2"
+    },
+    {
+     "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-AI-v1/ContactSheetJG-AI-v1.zip.008",
+     "bytes": 99614720,
+     "sha256": "7adffd72650f8effb8273d05b39d42a75fcbb642ee71a3cf297665dab0472690"
+    },
+    {
+     "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-AI-v1/ContactSheetJG-AI-v1.zip.009",
+     "bytes": 99614720,
+     "sha256": "b37f3b2cc2a256aa4c2bde0943088fe0bdf607fc5483fed5eb693e04f72641e5"
+    },
+    {
+     "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-AI-v1/ContactSheetJG-AI-v1.zip.010",
+     "bytes": 99614720,
+     "sha256": "c03815602369b538060919571c879e697679f86c56ab541f48b8e311e6010e32"
+    },
+    {
+     "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-AI-v1/ContactSheetJG-AI-v1.zip.011",
+     "bytes": 64918466,
+     "sha256": "66dd3b41eb7b0eb556c340944a2983f675a192e7650c0c2f6de395013a510ef9"
+    }
+   ],
+   "release": "ContactSheetJG-AI-v1"
+  }
+ ]
+}
