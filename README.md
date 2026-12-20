@@ -20,3 +20,10 @@ with the lists its program reads, and its Releases are named after that folder:
 New versions are built and published with `build/make_ai_pack.py` in the ContactSheet
 repository. The models (SigLIP, RT-DETRv2) and libraries (onnxruntime, tokenizers) are
 published under the Apache 2.0 and MIT licences; see `NOTICE.txt` inside each pack.
+
+## Licences
+
+Contact Sheet JG is (c) 2026 Justinker and free to use; see `LICENSE.txt` in the program.
+The AI models and libraries in the AI Tagger releases belong to their respective owners
+and are distributed under their own licences (Apache 2.0, MIT), listed in `NOTICE.txt`
+inside each pack.
