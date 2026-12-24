@@ -9,6 +9,16 @@
    "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.1.0/ContactSheetJG-App-1.1.0.zip",
    "bytes": 452481,
    "sha256": "122f37b7f1acd4424a1ac2893e720465a00f03968000616a377bba1ad39f63fb"
+  },
+  {
+   "version": "1.2.2",
+   "date": "2026-12-24",
+   "notes": "- New: automatic backups of the catalog, exporting one yourself, and reverting to one (menu, Backup)\n- Fixed: pictures with see-through areas came out black\n- Fixed: 16-bit black-and-white scans came out white\n- Fixed: some black-and-white and print pictures showed as broken thumbnails\n- Thumbnails already in the catalog are repaired by themselves; for some, the next time their drive is scanned",
+   "python": "3.12",
+   "release": "ContactSheetJG-App-1.2.2",
+   "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.2.2/ContactSheetJG-App-1.2.2.zip",
+   "bytes": 465598,
+   "sha256": "fd72c2d19e6118ba9cb371b490e209e3de23e65f322ba64d0de033d81ae011d2"
   }
  ],
  "about": "Versions of Contact Sheet JG. The program reads this list (contactsheet/updater.py) and offers the newest; each zip is attached to the GitHub Release named in its entry."
