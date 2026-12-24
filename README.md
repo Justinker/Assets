@@ -8,10 +8,15 @@ with the lists its program reads, and its Releases are named after that folder:
 
 | Folder | Releases |
 | --- | --- |
-| `ContactSheetJG/` | `ContactSheetJG-AI-<version>` (optional AI Tagger) |
+| `ContactSheetJG/` | `ContactSheetJG-App-<version>` (the program), `ContactSheetJG-AI-<version>` (optional AI Tagger) |
 
 ## ContactSheetJG/
 
+To get the program, download `ContactSheetJG-App-<version>-Full.zip` from the newest
+`ContactSheetJG-App-` Release, unzip it anywhere and double-click `Contact Sheet JG.bat`
+(Windows; nothing is installed).
+
+- `releases.json`: the program versions. Contact Sheet JG reads it to offer updates.
 - `ai-models.json`: the AI Tagger versions Contact Sheet JG offers (size, SHA-256
   checksums, and where each piece is). The program reads this list and downloads only
   from the `ContactSheetJG-AI-` Releases of this repository, checking every checksum

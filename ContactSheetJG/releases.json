@@ -1,0 +1,15 @@
+{
+ "versions": [
+  {
+   "version": "1.1.0",
+   "date": "2026-12-23",
+   "notes": "- The menu is shorter, with submenus, and the top bar fits small windows\n- New: shortcuts on the desktop and in the Start menu (menu, Drives and startup)\n- New: choose the thumbnail size (menu, Thumbnails)\n- The icon by the clock switches to the open window instead of opening another\n- Quit closes everything, including the window\n- Paused AI tagging can be resumed from the top bar\n- Drives are left alone after a scan, so they are easier to eject",
+   "python": "3.12",
+   "release": "ContactSheetJG-App-1.1.0",
+   "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.1.0/ContactSheetJG-App-1.1.0.zip",
+   "bytes": 452481,
+   "sha256": "122f37b7f1acd4424a1ac2893e720465a00f03968000616a377bba1ad39f63fb"
+  }
+ ],
+ "about": "Versions of Contact Sheet JG. The program reads this list (contactsheet/updater.py) and offers the newest; each zip is attached to the GitHub Release named in its entry."
+}
