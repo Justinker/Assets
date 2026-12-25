@@ -49,6 +49,16 @@
    "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.4.0/ContactSheetJG-App-1.4.0.zip",
    "bytes": 2896768,
    "sha256": "97e00391307bc7aab4c9b4f46cd9170a94fe8603fd32377bf452fc22645a273b"
+  },
+  {
+   "version": "1.5.3",
+   "date": "2026-12-24",
+   "notes": "- More picture files: WebP, GIF, BMP, AVIF and JFIF\n- More camera RAW files: Hasselblad, Phase One, Leaf, Leica, Mamiya, Sigma, Minolta, Kodak, Epson, GoPro and older Sony\n- New Date filter on the left of the gallery: pick a day and how many days around it\n- Show in Explorer now opens the folder in front\n- \"Show this folder\" is now called \"Filter gallery to this folder\"\n\nAfter updating, scan each drive once more to find the new kinds of files.",
+   "python": "3.12",
+   "release": "ContactSheetJG-App-1.5.3",
+   "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.5.3/ContactSheetJG-App-1.5.3.zip",
+   "bytes": 2900722,
+   "sha256": "03a234e372b426551d5ab5e3c52cc70dfe836f2a4025c05ede5936ae317bf0f7"
   }
  ],
  "about": "Versions of Contact Sheet JG. The program reads this list (contactsheet/updater.py) and offers the newest; each zip is attached to the GitHub Release named in its entry."
