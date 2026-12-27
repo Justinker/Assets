@@ -69,6 +69,16 @@
    "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.6.0/ContactSheetJG-App-1.6.0.zip",
    "bytes": 2936077,
    "sha256": "521415ade2cb0cfa3d7849e9267a17b539b7424e15eba23d06df33ce77d8e3cd"
+  },
+  {
+   "version": "1.7.1",
+   "date": "2026-12-27",
+   "notes": "New Safety list entry \"One copy is fine\": right-click photos, or drag them there, when they don't need a second copy. They leave \"At risk\", which shows a green check mark when nothing is left. The Safety list can be closed; the number at risk then shows beside its heading. Right-click the taskbar icon to quit. The drive list and searching are much faster in large catalogs.",
+   "python": "3.12",
+   "release": "ContactSheetJG-App-1.7.1",
+   "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.7.1/ContactSheetJG-App-1.7.1.zip",
+   "bytes": 2942032,
+   "sha256": "18f4a12aca98bdec200242c7e13500425536b61701ca111491ca9271d5d89670"
   }
  ],
  "about": "Versions of Contact Sheet JG. The program reads this list (contactsheet/updater.py) and offers the newest; each zip is attached to the GitHub Release named in its entry."
