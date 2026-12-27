@@ -1,66 +1,6 @@
 {
  "versions": [
   {
-   "version": "1.1.0",
-   "date": "2026-12-23",
-   "notes": "- The menu is shorter, with submenus, and the top bar fits small windows\n- New: shortcuts on the desktop and in the Start menu (menu, Drives and startup)\n- New: choose the thumbnail size (menu, Thumbnails)\n- The icon by the clock switches to the open window instead of opening another\n- Quit closes everything, including the window\n- Paused AI tagging can be resumed from the top bar\n- Drives are left alone after a scan, so they are easier to eject",
-   "python": "3.12",
-   "release": "ContactSheetJG-App-1.1.0",
-   "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.1.0/ContactSheetJG-App-1.1.0.zip",
-   "bytes": 452481,
-   "sha256": "122f37b7f1acd4424a1ac2893e720465a00f03968000616a377bba1ad39f63fb"
-  },
-  {
-   "version": "1.2.2",
-   "date": "2026-12-24",
-   "notes": "- New: automatic backups of the catalog, exporting one yourself, and reverting to one (menu, Backup)\n- Fixed: pictures with see-through areas came out black\n- Fixed: 16-bit black-and-white scans came out white\n- Fixed: some black-and-white and print pictures showed as broken thumbnails\n- Thumbnails already in the catalog are repaired by themselves; for some, the next time their drive is scanned",
-   "python": "3.12",
-   "release": "ContactSheetJG-App-1.2.2",
-   "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.2.2/ContactSheetJG-App-1.2.2.zip",
-   "bytes": 465598,
-   "sha256": "fd72c2d19e6118ba9cb371b490e209e3de23e65f322ba64d0de033d81ae011d2"
-  },
-  {
-   "version": "1.3.1",
-   "date": "2026-12-24",
-   "notes": "- Fixed: photos were called missing, and shown in grey, until a drive's first scan had finished\n- New: export thumbnails as ordinary pictures (open a photo, or select several)\n- A photo that really is missing shows its colors when you point at it\n- After an update, the newest thumbnails are always shown",
-   "python": "3.12",
-   "release": "ContactSheetJG-App-1.3.1",
-   "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.3.1/ContactSheetJG-App-1.3.1.zip",
-   "bytes": 467612,
-   "sha256": "ed19791350ff5001d6aabca8243c6c667db8109e6a93df0a32becfcc9713c69e"
-  },
-  {
-   "version": "1.3.2",
-   "date": "2026-12-24",
-   "notes": "- Fixed: the icon on the taskbar was blurry\n- New: the Tags and AI tags headings show how many different tags there are",
-   "python": "3.12",
-   "release": "ContactSheetJG-App-1.3.2",
-   "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.3.2/ContactSheetJG-App-1.3.2.zip",
-   "bytes": 468519,
-   "sha256": "cd7b7a72f4e6b25e5f550863ade1408f4095855dc26e031441108f6cee43b362"
-  },
-  {
-   "version": "1.4.0",
-   "date": "2026-12-24",
-   "notes": "Photoshop (PSD, PSB) and HEIC files are now in the catalog: scan each drive once to pick them up. New under Safety: duplicates on the same drive. A folder button in the photo preview opens the photo in Explorer. A new photo that reuses an old file name no longer replaces the old one in the catalog, and edited photos keep their star and tags.",
-   "python": "3.12",
-   "release": "ContactSheetJG-App-1.4.0",
-   "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.4.0/ContactSheetJG-App-1.4.0.zip",
-   "bytes": 2896768,
-   "sha256": "97e00391307bc7aab4c9b4f46cd9170a94fe8603fd32377bf452fc22645a273b"
-  },
-  {
-   "version": "1.5.3",
-   "date": "2026-12-24",
-   "notes": "- More picture files: WebP, GIF, BMP, AVIF and JFIF\n- More camera RAW files: Hasselblad, Phase One, Leaf, Leica, Mamiya, Sigma, Minolta, Kodak, Epson, GoPro and older Sony\n- New Date filter on the left of the gallery: pick a day and how many days around it\n- Show in Explorer now opens the folder in front\n- \"Show this folder\" is now called \"Filter gallery to this folder\"\n\nAfter updating, scan each drive once more to find the new kinds of files.",
-   "python": "3.12",
-   "release": "ContactSheetJG-App-1.5.3",
-   "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.5.3/ContactSheetJG-App-1.5.3.zip",
-   "bytes": 2900722,
-   "sha256": "03a234e372b426551d5ab5e3c52cc70dfe836f2a4025c05ede5936ae317bf0f7"
-  },
-  {
    "version": "1.6.0",
    "date": "2026-12-25",
    "notes": "- New: Projects. Gather photos you need for something, see the fewest drives to plug in, and copy the originals to one folder\n- New: choose where a project's folder goes when you make it, or relocate it later with everything in it\n- New: clean up the missing files of a drive, after seeing where those photos are now\n- Renamed photos show their newest name, with +1 for other names. Search finds any of them\n- Tidier buttons with icons. Hold the mouse still over one to read what it does\n- The help has buttons to jump to each part",
