@@ -79,6 +79,16 @@
    "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.7.1/ContactSheetJG-App-1.7.1.zip",
    "bytes": 2942032,
    "sha256": "18f4a12aca98bdec200242c7e13500425536b61701ca111491ca9271d5d89670"
+  },
+  {
+   "version": "1.7.2",
+   "date": "2026-12-27",
+   "notes": "Security improvements: other web pages cannot reach the program or show it inside themselves, and unusual or disguised picture files are refused before they are opened. Your photos and catalog are not affected.",
+   "python": "3.12",
+   "release": "ContactSheetJG-App-1.7.2",
+   "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.7.2/ContactSheetJG-App-1.7.2.zip",
+   "bytes": 2942925,
+   "sha256": "becf994bc25d8b4e444e863dc6e2d9b47c7d4e599147d8a065dd4bf13a4ae98a"
   }
  ],
  "about": "Versions of Contact Sheet JG. The program reads this list (contactsheet/updater.py) and offers the newest; each zip is attached to the GitHub Release named in its entry."
