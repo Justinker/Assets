@@ -29,6 +29,16 @@
    "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.7.2/ContactSheetJG-App-1.7.2.zip",
    "bytes": 2942925,
    "sha256": "becf994bc25d8b4e444e863dc6e2d9b47c7d4e599147d8a065dd4bf13a4ae98a"
+  },
+  {
+   "version": "1.8.0",
+   "date": "2026-12-28",
+   "notes": "New: My AI subjects (menu, AI Tagger). Type something you photograph often, such as \"canoe\", look at the matches, choose how strict to be, and the AI Tagger tags those photos, and new ones as they are scanned. No new scan is needed. Tags you added, accepted or rejected yourself stay as they are. Future updates can also add words to the built-in subject list without downloading the AI Tagger again.",
+   "python": "3.12",
+   "release": "ContactSheetJG-App-1.8.0",
+   "url": "https://github.com/Justinker/Assets/releases/download/ContactSheetJG-App-1.8.0/ContactSheetJG-App-1.8.0.zip",
+   "bytes": 2947565,
+   "sha256": "9a25d2cc80c6efab31f167b227f9e8257ffd5c0158877c858661b396251ec2a9"
   }
  ],
  "about": "Versions of Contact Sheet JG. The program reads this list (contactsheet/updater.py) and offers the newest; each zip is attached to the GitHub Release named in its entry."
